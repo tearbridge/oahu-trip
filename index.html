@@ -89,7 +89,9 @@ const P={
  lnk:["Lanikai 海滩",21.3925,-157.7155],
  ktown:["Kailua 小镇",21.3950,-157.7400],
  halo:["Halona 喷泉洞",21.2833,-157.6770],
- mkp:["Makapu'u 观景台",21.3100,-157.6560]
+ mkp:["Makapu'u 观景台",21.3100,-157.6560],
+ ara:["Arancino on Beachwalk",21.2793,-157.8315],
+ chk:["Costco Hawaii Kai",21.28588,-157.70763]
 };
 const DAYS=[
 {d:"12/12",wear:"✈️ 飞机上：长裤 + 薄外套（12/12 早上 SJC 只有 5–10°C，机舱里也冷）。落地后换短袖、短裤或连衣裙。今天逛街走路多，穿好走的运动鞋或软底凉鞋。",w:"周六",title:"抵达 · Waikiki 逛街",type:["land"],car:"no",carNote:"机场到酒店叫 Uber XL，三个人加行李，约 40 分钟。",
@@ -117,17 +119,17 @@ const DAYS=[
   {go:`🚗 开车约 36 分钟（沿东海岸北上）`,p:"gio",t:"16:05",txt:"Giovanni's 虾车（Kahuku，周一开到 18:30）吃全熟蒜蓉虾当早晚饭，这个点排队短。（若坐完大巴累了，也可直接从牧场开约 40 分钟回酒店逛 16:00–20:00 一楼农夫市集。）"},
   {go:`🚗 开车约 21 分钟（沿北岸经过 Sunset Beach）`,p:"wb",t:"17:00",txt:"Sunset Beach / Waimea Bay 岸上看冬季大浪和 17:50 左右海边日落，停留 30–40 分钟。",warn:"冬季北岸浪大、离岸流强，只在岸上看不要下水。"},
   {go:`🚗 开车约 67 分钟（H2 → H1 回程）`,p:"hotel",t:"18:45",txt:"回酒店交 Valet。如果 20:00 前回来还能顺手逛一眼 1 楼农夫市集，19:15–21:00 3 层酒廊还有免费甜点。"}]},
-{d:"12/15",wear:"🐢 上午：泳衣 + 长袖防晒泳衣，拖鞋或水鞋。下午东岸海滩：短袖短裤、凉鞋，戴帽子和墨镜，带薄外套和折叠伞（东岸风大，常有阵雨）。",w:"周二",title:"Turtle Canyon 看海龟 · Kailua 和 Lanikai 海滩",type:["sea","land"],car:"yes",carNote:"上午浮潜不用车（从 Waikiki 海滩直接上船）；下午开车去东岸，单程约 30 分钟，走 Pali 公路。",
+{d:"12/15",wear:"🐢 上午：泳衣 + 长袖防晒泳衣，拖鞋。下午东南岸观景：休闲短袖短裤 + 防风薄外套（喷泉洞和 Makapu'u 观景台风大）。",w:"周二",title:"Turtle Canyon 看海龟 · 东南岸观景 · Costco",type:["sea","land"],car:"yes",carNote:"上午浮潜步行；16:00 自驾东南岸看喷泉洞和 Makapu'u 观景台，回程顺路逛 Costco Hawaii Kai（开到 20:30）。",
  stops:[
-  {p:"hotel",t:"08:10",txt:"从酒店走去 Outrigger Reef 酒店签到。"},
-  {go:"🚶 步行约 15–20 分钟",p:"kew",t:"08:30",txt:"Holokai 双体船 Turtle Canyon 浮潜，已订 09:00–11:30，3 人。08:30 前到 Outrigger Reef 酒店（2169 Kalia Rd）里面签到，在 ABC Store 对面的商铺走廊，然后从海滩直接上船。",bring:"晕船药、泳衣、毛巾、reef-safe 防晒。船上提供面镜，自带的更贴合。",warn:"出发前每个人都要在网上签好免责声明（waiver），链接在确认邮件里。"},
-  {go:"🚤 坐船约 15 分钟",p:"tc",t:"08:30",txt:"海龟常在这片礁石附近休息、觅食，浮在水面上就能看到。请不要触碰。"},
-  {go:"🚶 上岸后步行约 10 分钟",p:"ivw",t:"11:45",txt:"上岸后在 Island Vintage Wine Bar 吃午饭，在 Royal Hawaiian Center C 栋 2 楼，从酒店走路就到。",warn:"每天 07:00–22:00，可以订位。"},
-  {go:"🚶 步行约 10 分钟",p:"hotel",t:"12:45",txt:"回酒店换衣服，开车出发去东岸。"},
-  {go:"🚗 开车约 35 分钟（Pali 公路）",p:"kbp",t:"13:20",txt:"车停在 Kailua 海滩公园。这里沙滩宽、沙子细，可以先在这边走一走。",bring:"沙滩巾、防晒、帽子、墨镜、饮用水。",warn:"冬天东岸风大，下水要看浪况；下午偶尔会有阵雨，带一件薄外套。"},
-  {go:"🚶 步行约 20 分钟",p:"lnk",t:"14:00",txt:"从停车场步行约 20 分钟到 Lanikai 海滩，从住宅区里的公共小路下到沙滩。海水颜色很好看，海上能看到两座小岛（Mokulua）。在这里停留 1 小时左右。",warn:"Lanikai 在住宅区里，没有停车场，所以车停在 Kailua 海滩公园走过去。"},
-  {go:"🚶 走回停车场 + 🚗 开车约 5 分钟",p:"ktown",t:"15:30",txt:"Kailua 小镇逛一逛，喝咖啡、吃刨冰，镇上有不少小店。"},
-  {go:"🚗 开车约 30 分钟",p:"hotel",t:"17:00",txt:"走 Pali 公路回 Waikiki，约 30 分钟。晚上在 Kalakaua 大道散步。"}]},
+  {p:"hotel",t:"08:10",txt:"从酒店步行去 Outrigger Reef 酒店签到。"},
+  {go:"🚶 步行约 15–20 分钟",p:"kew",t:"08:30",txt:"Holokai 双体船 Turtle Canyon 浮潜（09:00–11:30，3 人），Outrigger Reef 酒店内 ABC Store 对面签到，海滩上船。"},
+  {go:"🚤 坐船约 15 分钟",p:"tc",t:"09:00",txt:"Turtle Canyon 外海礁石区看绿海龟。"},
+  {go:"🚶 上岸步行约 3 分钟",p:"ara",t:"11:45",txt:"午饭在 Arancino on Beachwalk（255 Beach Walk）吃意面和披萨。"},
+  {go:"🚶 步行约 10 分钟",p:"hotel",t:"13:30",txt:"回酒店冲澡、泳池歇脚，16:00 开车出发走东南岸。"},
+  {go:`🚗 开车约 26 分钟（晚高峰多留 10 分钟）`,p:"halo",t:"16:30",txt:"<b>Halona 喷泉洞（Halona Blowhole Lookout）</b>，路边停车下车即看海浪喷泉和旁边悬崖小沙滩，停 15 分钟。",bring:"防风外套（风大）。",warn:"不要翻越栏杆。"},
+  {go:`🚗 开车约 5 分钟`,p:"mkp",t:"16:50",txt:"<b>Makapu'u 观景台（Makapu'u Point Lookout）</b>，高处俯瞰整段东岸海岸线和海上两座小岛，停 15–20 分钟。",bring:"防风外套、墨镜。"},
+  {go:`🚗 开车约 11 分钟（往回顺路）`,p:"chk",t:"17:20",txt:"<b>Costco Hawaii Kai（333A Keahole St）</b>，人少好停车，买零食/伴手礼/日用品。周二营业至 20:30。",bring:"Costco 会员卡（或 App）。"},
+  {go:`🚗 开车约 22 分钟`,p:"hotel",t:"19:00",txt:"回酒店自助免费停车，晚上早点歇着，明早 06:25 要步行去 Marriott 坐恐龙湾大巴。"}]},
 {d:"12/16",wear:"🐠 恐龙湾：泳衣直接穿在里面 + 防晒泳衣，下水穿水鞋（有礁石），带一套干衣服和毛巾。晚上吃烤串随意穿。",w:"周三",title:"恐龙湾浮潜（接驳套票）· 还车 · 逛街烤串",type:["sea"],car:"opt",carNote:"上午坐已订的 Roberts Hawaii 大巴去恐龙湾，不用开车。中午回来后在 15:30 门店关门前还车到 The Twin Fin（就在下车点 Marriott 旁边）。",
  stops:[
   {p:"hotel",t:"06:25",txt:"提前在 3 层酒廊抓两口早饭（06:00 开门），06:25 从酒店步行 4–5 分钟去 Marriott 旅游大巴站。"},
